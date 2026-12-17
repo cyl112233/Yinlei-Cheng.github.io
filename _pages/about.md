@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-My research interests lie in computer vision and agent-based systems, with a particular focus on vision-language-action (VLA) techniques for cross-modal perception and interaction. From the perspective of Control Science and Engineering, I aim to bridge perception and decision-making with requirements on robustness, safety, and reliable control in complex environments. 
+My research focuses on end-to-end autonomous driving, with an emphasis on vision-language-action (VLA) models, generative trajectory planning, and reinforcement learning. I am particularly interested in exploring how multimodal foundation models can improve scene understanding, decision-making, and motion planning, enabling autonomous vehicles to navigate diverse and complex traffic scenarios safely and efficiently.
 
 <span class="anchor" id="news"></span>
 # 🔥 News
