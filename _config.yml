@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yinlei Cheng"
-description              : "Focusing primarily on semantic segmentation and leveraging VLA techniques for agent-based cross-modal perception and interaction. "
+description              : "Focusing primarily on end-to-end autonomous driving, leveraging vision-language-action (VLA) models, diffusion-based trajectory planning, reinforcement learning, and multi-teacher knowledge distillation to enhance scene understanding, decision-making, and planning capabilities in complex driving environments. "
 repository               : "https://cyl112233.github.io/Yinlei-Cheng.github.io/"
 google_scholar_stats_use_cdn : true
 
